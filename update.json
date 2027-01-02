@@ -1,0 +1,42 @@
+{
+ "version": "0.9.54",
+ "windows": {
+  "file": "WestSideTales-windows.zip",
+  "size": 532448555,
+  "sha256": "53a77950afb87334f86130f63c638b5fc48b1a13e9279b3ed8e599959380832c",
+  "parts": [
+   "0.9.54/WestSideTales-windows.zip.001",
+   "0.9.54/WestSideTales-windows.zip.002",
+   "0.9.54/WestSideTales-windows.zip.003",
+   "0.9.54/WestSideTales-windows.zip.004",
+   "0.9.54/WestSideTales-windows.zip.005",
+   "0.9.54/WestSideTales-windows.zip.006",
+   "0.9.54/WestSideTales-windows.zip.007",
+   "0.9.54/WestSideTales-windows.zip.008",
+   "0.9.54/WestSideTales-windows.zip.009",
+   "0.9.54/WestSideTales-windows.zip.010",
+   "0.9.54/WestSideTales-windows.zip.011",
+   "0.9.54/WestSideTales-windows.zip.012"
+  ]
+ },
+ "mac": {
+  "file": "WestSideTales-mac.zip",
+  "size": 560002578,
+  "sha256": "f7cdd46f6392549e5f3e347b0a486d7a9ab93532f358f686e6ca1401876de8bd",
+  "parts": [
+   "0.9.54/WestSideTales-mac.zip.001",
+   "0.9.54/WestSideTales-mac.zip.002",
+   "0.9.54/WestSideTales-mac.zip.003",
+   "0.9.54/WestSideTales-mac.zip.004",
+   "0.9.54/WestSideTales-mac.zip.005",
+   "0.9.54/WestSideTales-mac.zip.006",
+   "0.9.54/WestSideTales-mac.zip.007",
+   "0.9.54/WestSideTales-mac.zip.008",
+   "0.9.54/WestSideTales-mac.zip.009",
+   "0.9.54/WestSideTales-mac.zip.010",
+   "0.9.54/WestSideTales-mac.zip.011",
+   "0.9.54/WestSideTales-mac.zip.012",
+   "0.9.54/WestSideTales-mac.zip.013"
+  ]
+ }
+}
